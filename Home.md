@@ -9,7 +9,4 @@ For an in-depth discussion of OEE, see the following articles as posted on our [
 In it's simplest form, OEE can be calculated using a very simple formula as follows:<br/>
 OEE = Ideal time to produce good parts / actual time to produce all parts
 
-![Machines - Running](https://i1.wp.com/leanexecution.files.wordpress.com/2018/03/presssimulation.jpg?ssl=1&w=450)
-
-
 ![Versalytics.org](https://i1.wp.com/leanexecution.files.wordpress.com/2015/10/versalytics-logo.jpg?ssl=1&w=450)
